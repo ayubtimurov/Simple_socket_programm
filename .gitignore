@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+uv.lock
+External Libraries/
+Scratches and Consoles/
